@@ -1,9 +1,9 @@
 # DESIGN.md: RAM Body Spa
 
-Замысел: estéticas, design0, палитра и шрифты выбраны по нише и hash(slug); один радиус на сайт; одна главная кнопка WhatsApp.
+Замысел: masajes, design0, палитра и шрифты выбраны по нише и hash(slug); один радиус на сайт; одна главная кнопка WhatsApp.
 
-- Цвета (hex): фон #fbf4e8, текст #3b1f14, акцент #b6400b, текст на акценте #ffffff, поверхность #ffffff
-- Шрифты: заголовки Cormorant Garamond, текст Manrope
+- Цвета (hex): фон #E8DFCF, текст #26292B, акцент #8a6a2f, текст на акценте #ffffff, поверхность #f5eee0
+- Шрифты: заголовки Playfair Display, текст Figtree
 - Радиус: --rad (кнопки и карточки одинаковы)
 - h1: Spa en Progreso, Monterrey
 - Новогодний слой: да
